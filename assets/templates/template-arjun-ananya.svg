@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="aaBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f6efe2"/>
+      <stop offset="50%" style="stop-color:#f0e8dc"/>
+      <stop offset="100%" style="stop-color:#e8dfd1"/>
+    </linearGradient>
+    <linearGradient id="aaBurgundy" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#541f27"/>
+      <stop offset="50%" style="stop-color:#7b2d3a"/>
+      <stop offset="100%" style="stop-color:#541f27"/>
+    </linearGradient>
+    <linearGradient id="aaGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#e8d3a2"/>
+      <stop offset="50%" style="stop-color:#f0dba8"/>
+      <stop offset="100%" style="stop-color:#e8d3a2"/>
+    </linearGradient>
+    <linearGradient id="aaPetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f6efe2"/>
+      <stop offset="100%" style="stop-color:#e8d3a2"/>
+    </linearGradient>
+    <radialGradient id="aaGlow" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" style="stop-color:rgba(232,211,162,0.2)"/>
+      <stop offset="100%" style="stop-color:transparent"/>
+    </radialGradient>
+    <filter id="aaShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#541f27" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="800" fill="url(#aaBg)"/>
+  <rect width="600" height="800" fill="url(#aaGlow)"/>
+  
+  <!-- Floating petals (decorative) -->
+  <g fill="url(#aaPetal)" opacity="0.6" filter="url(#aaShadow)">
+    <ellipse cx="80" cy="120" rx="18" ry="8" transform="rotate(-25 80 120)"/>
+    <ellipse cx="500" cy="150" rx="14" ry="6" transform="rotate(15 500 150)"/>
+    <ellipse cx="50" cy="350" rx="12" ry="5" transform="rotate(-40 50 350)"/>
+    <ellipse cx="540" cy="400" rx="16" ry="7" transform="rotate(30 540 400)"/>
+    <ellipse cx="100" cy="600" rx="10" ry="4" transform="rotate(20 100 600)"/>
+    <ellipse cx="480" cy="650" rx="14" ry="6" transform="rotate(-35 480 650)"/>
+    <ellipse cx="300" cy="80" rx="20" ry="9" transform="rotate(10 300 80)"/>
+    <ellipse cx="300" cy="720" rx="18" ry="8" transform="rotate(-10 300 720)"/>
+  </g>
+  
+  <!-- Decorative border -->
+  <rect x="25" y="25" width="550" height="750" fill="none" stroke="url(#aaGold)" stroke-width="1" rx="16" opacity="0.4"/>
+  <rect x="35" y="35" width="530" height="730" fill="none" stroke="#e8d3a2" stroke-width="0.5" rx="8" opacity="0.2"/>
+  
+  <!-- Top - Monogram -->
+  <g transform="translate(300, 100)" text-anchor="middle">
+    <circle r="38" fill="url(#aaBurgundy)" opacity="0.1"/>
+    <circle r="38" fill="none" stroke="url(#aaGold)" stroke-width="1" opacity="0.5"/>
+    <text x="0" y="10" font-family="Italiana, Georgia, serif" font-size="28" font-weight="400" fill="url(#aaBurgundy)" letter-spacing="0.1em">A<span style="fill:url(#aaGold);"> &amp; </span>A</text>
+    <text x="0" y="55" font-family="Manrope, Inter, sans-serif" font-size="9" fill="#7b2d3a" letter-spacing="0.3em" text-transform="uppercase">Arjun &amp; Ananya</text>
+  </g>
+  
+  <!-- Center - Invitation Card -->
+  <g transform="translate(300, 350)" text-anchor="middle">
+    <!-- Invitation paper -->
+    <rect x="-160" y="-140" width="320" height="280" fill="#fdfbf7" rx="4" filter="url(#aaShadow)"/>
+    <rect x="-155" y="-135" width="310" height="270" fill="none" stroke="url(#aaGold)" stroke-width="1.5" rx="2"/>
+    <rect x="-145" y="-125" width="290" height="250" fill="none" stroke="#e8d3a2" stroke-width="0.5" rx="1"/>
+    
+    <!-- Invitation content -->
+    <text x="0" y="-90" font-family="Cormorant Garamond, Georgia, serif" font-size="14" fill="#7b2d3a" letter-spacing="0.1em" font-style="italic">With the blessings of our families</text>
+    <text x="0" y="-60" font-family="Cormorant Garamond, Georgia, serif" font-size="30" font-weight="400" fill="#541f27">Arjun <tspan fill="url(#aaGold)">&amp;</tspan> Ananya</text>
+    <text x="0" y="-25" font-family="Manrope, Inter, sans-serif" font-size="12" fill="#7b2d3a" letter-spacing="0.05em">request the pleasure of your company</text>
+    
+    <!-- Divider -->
+    <g transform="translate(0, -5)">
+      <line x1="-60" y1="0" x2="60" y2="0" stroke="url(#aaGold)" stroke-width="1"/>
+      <circle cx="0" cy="0" r="3" fill="url(#aaGold)"/>
+    </g>
+    
+    <text x="0" y="25" font-family="Cormorant Garamond, Georgia, serif" font-size="18" fill="#541f27" letter-spacing="0.05em">18 February 2027</text>
+    <text x="0" y="50" font-family="Manrope, Inter, sans-serif" font-size="11" fill="#7b2d3a">Six o'clock in the evening</text>
+    <text x="0" y="72" font-family="Manrope, Inter, sans-serif" font-size="11" fill="#7b2d3a" letter-spacing="0.02em">The Palace Courtyard · The City Palace · Udaipur</text>
+    
+    <!-- Seven promises hint -->
+    <g transform="translate(0, 105)">
+      <circle r="25" fill="none" stroke="url(#aaGold)" stroke-width="1" opacity="0.4"/>
+      <g fill="url(#aaBurgundy)" font-family="Manrope, Inter, sans-serif" font-size="7" font-weight="500">
+        <text x="0" y="-18" text-anchor="middle">7</text>
+        <text x="0" y="-5" text-anchor="middle">PROMISES</text>
+      </g>
+      <g stroke="url(#aaGold)" stroke-width="1" opacity="0.3">
+        <line x1="0" y1="10" x2="0" y2="25"/>
+        <line x1="-20" y1="20" x2="20" y2="20"/>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Events strip -->
+  <g transform="translate(300, 620)" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="10" letter-spacing="0.1em">
+    <text x="0" y="-15" fill="#541f27" letter-spacing="0.2em" text-transform="uppercase" opacity="0.6">Celebrations</text>
+    <g fill="#7b2d3a">
+      <text x="-150" y="8" text-anchor="end" opacity="0.5">Mehendi</text>
+      <text x="-75" y="8" text-anchor="end" opacity="0.7">Haldi</text>
+      <text x="0" y="8" fill="url(#aaBurgundy)" font-weight="500">Sangeet</text>
+      <text x="75" y="8" text-anchor="start" opacity="0.7">Wedding</text>
+      <text x="150" y="8" text-anchor="start" opacity="0.5">Reception</text>
+    </g>
+    <g fill="#e8d3a2" font-size="8">
+      <text x="-150" y="26" text-anchor="end">16 FEB</text>
+      <text x="-75" y="26" text-anchor="end">17 FEB</text>
+      <text x="0" y="26">17 FEB</text>
+      <text x="75" y="26" text-anchor="start">18 FEB</text>
+      <text x="150" y="26" text-anchor="start">18 FEB</text>
+    </g>
+  </g>
+  
+  <!-- Bottom - Venue -->
+  <g transform="translate(300, 720)" text-anchor="middle">
+    <text x="0" y="-10" font-family="Manrope, Inter, sans-serif" font-size="9" fill="#e8d3a2" letter-spacing="0.2em" text-transform="uppercase">The Venue</text>
+    <text x="0" y="12" font-family="Cormorant Garamond, Georgia, serif" font-size="18" fill="#541f27">The City Palace · Udaipur</text>
+    <text x="0" y="34" font-family="Manrope, Inter, sans-serif" font-size="9" fill="#7b2d3a" letter-spacing="0.1em">18 February 2027 · 6:00 PM</text>
+  </g>
+  
+  <!-- Hashtag -->
+  <g transform="translate(300, 775)" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="9" fill="#e8d3a2" letter-spacing="0.15em" opacity="0.6">
+    <text x="0" y="0">#ArjunWedsAnanya</text>
+  </g>
+  
+  <!-- Corner accents -->
+  <g fill="url(#aaGold)" opacity="0.3">
+    <circle cx="60" cy="60" r="2"/>
+    <circle cx="540" cy="60" r="2"/>
+    <circle cx="60" cy="740" r="2"/>
+    <circle cx="540" cy="740" r="2"/>
+  </g>
+  
+  <!-- "Interactive Journey" indicator -->
+  <g transform="translate(300, 790)" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="8" fill="#7b2d3a" opacity="0.4" letter-spacing="0.15em" text-transform="uppercase">
+    <text x="0" y="0">Interactive WebGL Experience</text>
+  </g>
+</svg>

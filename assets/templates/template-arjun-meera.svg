@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="amBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1513"/>
+      <stop offset="50%" style="stop-color:#2d2623"/>
+      <stop offset="100%" style="stop-color:#1a1513"/>
+    </linearGradient>
+    <linearGradient id="amGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#c5a87d"/>
+      <stop offset="50%" style="stop-color:#e8d5d1"/>
+      <stop offset="100%" style="stop-color:#c5a87d"/>
+    </linearGradient>
+    <linearGradient id="amBlush" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8d5d1"/>
+      <stop offset="100%" style="stop-color:#c9a9a6"/>
+    </linearGradient>
+    <radialGradient id="amGlow" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" style="stop-color:rgba(197,168,125,0.15)"/>
+      <stop offset="100%" style="stop-color:transparent"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="800" fill="url(#amBg)"/>
+  <rect width="600" height="800" fill="url(#amGlow)"/>
+  
+  <!-- Decorative border -->
+  <rect x="30" y="30" width="540" height="740" fill="none" stroke="url(#amGold)" stroke-width="1.5" rx="16" opacity="0.3"/>
+  <rect x="40" y="40" width="520" height="720" fill="none" stroke="url(#amBlush)" stroke-width="0.5" rx="8" opacity="0.2"/>
+  
+  <!-- Top ornament -->
+  <g transform="translate(300, 100)" fill="none" stroke="url(#amGold)" stroke-width="1" opacity="0.6">
+    <circle r="35"/>
+    <path d="M0,-45 Q-15,-55 -15,-65 Q0,-75 15,-65 Q15,-55 0,-45" stroke-linecap="round" fill="url(#amGold)" opacity="0.4"/>
+    <circle r="6" fill="url(#amGold)"/>
+  </g>
+  
+  <!-- Main content area -->
+  <g transform="translate(300, 380)" text-anchor="middle" font-family="Georgia, serif">
+    <!-- Couple names -->
+    <text x="0" y="-80" font-size="36" font-weight="400" fill="#fdfbf7" letter-spacing="0.05em">Arjun &amp; Meera</text>
+    <text x="0" y="-40" font-size="14" font-weight="300" fill="url(#amGold)" letter-spacing="0.3em" text-transform="uppercase">A Love Story in Three Acts</text>
+    
+    <!-- Divider -->
+    <g transform="translate(0, -10)">
+      <line x1="-60" y1="0" x2="60" y2="0" stroke="url(#amGold)" stroke-width="1" opacity="0.5"/>
+      <circle cx="0" cy="0" r="4" fill="url(#amGold)"/>
+      <line x1="-60" y1="16" x2="60" y2="16" stroke="url(#amBlush)" stroke-width="0.5" opacity="0.3"/>
+    </g>
+    
+    <!-- Date & Location -->
+    <text x="0" y="40" font-size="22" font-weight="500" fill="#fdfbf7" letter-spacing="0.1em">18 · 02 · 2027</text>
+    <text x="0" y="75" font-size="13" font-weight="300" fill="#e8d5d1" letter-spacing="0.1em">The Grand Palace · Falaknuma · Hyderabad</text>
+    
+    <!-- Decorative flourish -->
+    <g transform="translate(0, 120)" fill="none" stroke="url(#amGold)" stroke-width="1" opacity="0.5">
+      <path d="M-50,0 Q0,-20 50,0 M-40,8 Q0,-8 40,8 M-30,16 Q0,0 30,16" stroke-linecap="round"/>
+    </g>
+    
+    <!-- Events preview -->
+    <g transform="translate(0, 180)" font-size="11" fill="#c9a9a6" letter-spacing="0.1em" text-transform="uppercase">
+      <text x="-120" y="0" text-anchor="end">Mehendi</text>
+      <text x="0" y="0">Wedding</text>
+      <text x="120" y="0" text-anchor="start">Reception</text>
+      <text x="-120" y="22" text-anchor="end" fill="#c5a87d" font-size="10">17 FEB · 5 PM</text>
+      <text x="0" y="22" fill="#c5a87d" font-size="10">18 FEB · 6 PM</text>
+      <text x="120" y="22" text-anchor="start" fill="#c5a87d" font-size="10">18 FEB · 8 PM</text>
+    </g>
+  </g>
+  
+  <!-- Bottom ornament -->
+  <g transform="translate(300, 700)" fill="none" stroke="url(#amGold)" stroke-width="1" opacity="0.6">
+    <circle r="35"/>
+    <path d="M0,45 Q-15,55 -15,65 Q0,75 15,65 Q15,55 0,45" stroke-linecap="round" fill="url(#amGold)" opacity="0.4"/>
+    <circle r="6" fill="url(#amGold)"/>
+  </g>
+  
+  <!-- Corner accents -->
+  <g fill="url(#amGold)" opacity="0.2">
+    <circle cx="80" cy="80" r="2"/>
+    <circle cx="520" cy="80" r="2"/>
+    <circle cx="80" cy="720" r="2"/>
+    <circle cx="520" cy="720" r="2"/>
+  </g>
+  
+  <!-- "Cinematic Scroll" indicator -->
+  <g transform="translate(300, 760)" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#c5a87d" opacity="0.6" letter-spacing="0.2em" text-transform="uppercase">
+    <text x="0" y="0">Cinematic Scroll Experience</text>
+  </g>
+</svg>

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700">
+  <defs>
+    <linearGradient id="studioBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FDFBF7"/>
+      <stop offset="100%" style="stop-color:#F0E9DE"/>
+    </linearGradient>
+    <linearGradient id="accentGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#E8D5D1"/>
+      <stop offset="100%" style="stop-color:#C5A87D"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="700" fill="url(#studioBg)"/>
+  
+  <!-- Decorative border -->
+  <rect x="30" y="30" width="540" height="640" fill="none" stroke="url(#accentGold)" stroke-width="2" rx="24"/>
+  <rect x="40" y="40" width="520" height="620" fill="none" stroke="#E8D5D1" stroke-width="1" rx="16" opacity="0.5"/>
+  
+  <!-- Top decoration -->
+  <g transform="translate(300, 100)" fill="none" stroke="url(#accentGold)" stroke-width="1.5">
+    <circle r="25" opacity="0.5"/>
+    <path d="M0,-35 C-12,-42 -12,-50 0,-58 C12,-50 12,-42 0,-35" stroke-linecap="round"/>
+    <path d="M0,-35 C12,-42 12,-50 0,-58 C-12,-50 -12,-42 0,-35" stroke-linecap="round"/>
+    <circle r="6" fill="url(#accentGold)" opacity="0.8"/>
+  </g>
+  
+  <!-- Desk area -->
+  <g transform="translate(300, 400)">
+    <!-- Desk surface -->
+    <ellipse cx="0" cy="80" rx="220" ry="25" fill="#4A3F3A" opacity="0.9"/>
+    <ellipse cx="0" cy="80" rx="215" ry="20" fill="#6B5B53" opacity="0.3"/>
+    
+    <!-- Desk legs -->
+    <rect x="-190" y="80" width="12" height="120" fill="#4A3F3A" rx="3"/>
+    <rect x="178" y="80" width="12" height="120" fill="#4A3F3A" rx="3"/>
+    
+    <!-- Laptop -->
+    <g transform="translate(-40, -60)">
+      <rect x="-70" y="-10" width="140" height="90" fill="#2D2623" rx="6"/>
+      <rect x="-60" y="0" width="120" height="75" fill="#1A1513" rx="4"/>
+      <rect x="-60" y="75" width="120" height="10" fill="#2D2623" rx="2"/>
+      <!-- Screen content -->
+      <g fill="#C5A87D" opacity="0.8">
+        <rect x="-50" y="10" width="100" height="8" rx="2"/>
+        <rect x="-50" y="25" width="60" height="4" rx="2"/>
+        <rect x="-50" y="35" width="80" height="4" rx="2"/>
+        <rect x="-50" y="45" width="40" height="4" rx="2"/>
+      </g>
+    </g>
+    
+    <!-- Notebook -->
+    <g transform="translate(80, -80)">
+      <rect x="-60" y="-5" width="120" height="95" fill="#FDFBF7" rx="4" stroke="#E8D5D1" stroke-width="1"/>
+      <line x1="-40" y1="10" x2="40" y2="10" stroke="#E8D5D1" stroke-width="1"/>
+      <line x1="-40" y1="25" x2="40" y2="25" stroke="#E8D5D1" stroke-width="1"/>
+      <line x1="-40" y1="40" x2="40" y2="40" stroke="#E8D5D1" stroke-width="1"/>
+      <line x1="-40" y1="55" x2="40" y2="55" stroke="#E8D5D1" stroke-width="1"/>
+      <line x1="-40" y1="70" x2="40" y2="70" stroke="#E8D5D1" stroke-width="1"/>
+      <!-- Pen -->
+      <g transform="translate(50, -20)">
+        <rect x="-4" y="0" width="8" height="50" fill="#C5A87D" rx="2"/>
+        <polygon points="-4,0 4,0 0,-10" fill="#C5A87D"/>
+      </g>
+    </g>
+    
+    <!-- Coffee mug -->
+    <g transform="translate(-160, -70)">
+      <rect x="-20" y="0" width="40" height="50" fill="#FDFBF7" rx="4" stroke="#E8D5D1" stroke-width="1.5"/>
+      <path d="M20,10 Q35,25 20,40" fill="none" stroke="#E8D5D1" stroke-width="1.5" stroke-linecap="round"/>
+      <ellipse cx="0" cy="0" rx="20" ry="6" fill="#4A3F3A" opacity="0.8"/>
+    </g>
+    
+    <!-- Plant -->
+    <g transform="translate(180, -120)">
+      <rect x="-15" y="30" width="30" height="40" fill="#6B5B53" rx="4"/>
+      <ellipse cx="0" cy="30" rx="20" ry="10" fill="#4A3F3A"/>
+      <!-- Leaves -->
+      <g fill="#2D5F3D" opacity="0.8">
+        <ellipse cx="-25" cy="0" rx="15" ry="8" transform="rotate(-30 -25 0)"/>
+        <ellipse cx="25" cy="0" rx="15" ry="8" transform="rotate(30 25 0)"/>
+        <ellipse cx="-15" cy="-20" rx="12" ry="6" transform="rotate(-45 -15 -20)"/>
+        <ellipse cx="15" cy="-20" rx="12" ry="6" transform="rotate(45 15 -20)"/>
+        <ellipse cx="0" cy="-35" rx="10" ry="12"/>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Wall art / frames -->
+  <g transform="translate(300, 180)">
+    <!-- Frame 1 -->
+    <g transform="translate(-180, -20)">
+      <rect x="-60" y="-40" width="120" height="80" fill="#FDFBF7" stroke="#E8D5D1" stroke-width="2" rx="4"/>
+      <rect x="-50" y="-30" width="100" height="60" fill="url(#accentGold)" opacity="0.3" rx="2"/>
+      <!-- Floral in frame -->
+      <g fill="#C5A87D" opacity="0.6">
+        <circle cx="-20" cy="-10" r="8"/>
+        <circle cx="20" cy="-10" r="8"/>
+        <circle cx="0" cy="15" r="8"/>
+      </g>
+    </g>
+    
+    <!-- Frame 2 -->
+    <g transform="translate(180, -20)">
+      <rect x="-60" y="-40" width="120" height="80" fill="#FDFBF7" stroke="#E8D5D1" stroke-width="2" rx="4"/>
+      <rect x="-50" y="-30" width="100" height="60" fill="url(#accentGold)" opacity="0.3" rx="2"/>
+      <!-- Minimal lines in frame -->
+      <g stroke="#C5A87D" stroke-width="2" stroke-linecap="round" opacity="0.6">
+        <line x1="-30" y1="0" x2="30" y2="0"/>
+        <line x1="-20" y1="15" x2="20" y2="15"/>
+        <line x1="-10" y1="30" x2="10" y2="30"/>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Bottom decoration -->
+  <g transform="translate(300, 620)" fill="none" stroke="url(#accentGold)" stroke-width="1.5">
+    <circle r="25" opacity="0.5"/>
+    <path d="M0,35 C-12,42 -12,50 0,58 C12,50 12,42 0,35" stroke-linecap="round"/>
+    <path d="M0,35 C12,42 12,50 0,58 C-12,50 -12,42 0,35" stroke-linecap="round"/>
+    <circle r="6" fill="url(#accentGold)" opacity="0.8"/>
+  </g>
+  
+  <!-- Corner accents -->
+  <g fill="url(#accentGold)" opacity="0.3">
+    <circle cx="70" cy="70" r="3"/>
+    <circle cx="530" cy="70" r="3"/>
+    <circle cx="70" cy="630" r="3"/>
+    <circle cx="530" cy="630" r="3"/>
+  </g>
+  
+  <!-- Watermark text -->
+  <text x="300" y="670" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#C5A87D" opacity="0.5" font-style="italic">
+    The Weddings Frame Studio
+  </text>
+</svg>

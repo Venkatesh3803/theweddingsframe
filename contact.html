@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contact The Weddings Frame - Have a design in mind or want to know more about our invitations? Send us a message and we'll get back to you."
+    />
+    <meta name="theme-color" content="#FDFBF7" />
+    <title>Contact Us | The Weddings Frame</title>
+
+    <!-- Preconnect for fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>"
+    />
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header class="header" role="banner">
+      <nav class="nav container" aria-label="Main navigation">
+        <a
+          href="index.html"
+          class="logo"
+          aria-label="The Weddings Frame - Home"
+        >
+          The Weddings Frame
+        </a>
+
+        <ul class="nav-list" role="menubar">
+          <li role="none">
+            <a href="index.html" class="nav-link" role="menuitem">Home</a>
+          </li>
+          <li role="none">
+            <a href="templates.html" class="nav-link" role="menuitem"
+              >Templates</a
+            >
+          </li>
+          <li role="none">
+            <a href="about.html" class="nav-link" role="menuitem">About</a>
+          </li>
+          <li role="none">
+            <a href="contact.html" class="nav-link active" role="menuitem"
+              >Contact</a
+            >
+          </li>
+          <li role="none" class="nav-cta">
+            <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+          </li>
+        </ul>
+
+        <button
+          class="mobile-menu-btn"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="nav-list"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero" aria-labelledby="contact-title">
+      <div class="container">
+        <h1 id="contact-title" class="hero-title reveal">
+          Let's create something beautiful<br />
+          for your wedding.
+        </h1>
+        <p class="hero-description reveal" style="transition-delay: 0.2s">
+          Have a design in mind or want to know more about our invitations? Send
+          us a message and we'll get back to you.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="section" style="padding-top: var(--space-xl)">
+      <div class="container">
+        <div class="contact-content">
+          <!-- Contact Form -->
+          <form class="contact-form reveal" novalidate>
+            <h2
+              class="section-title"
+              style="text-align: left; margin-bottom: var(--space-xl)"
+            >
+              Send Enquiry
+            </h2>
+
+            <div class="form-group">
+              <label for="name" class="form-label"
+                >Full Name <span aria-hidden="true">*</span></label
+              >
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-input"
+                placeholder="Your name"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label"
+                >Email <span aria-hidden="true">*</span></label
+              >
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="you@example.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="phone" class="form-label"
+                >WhatsApp / Phone Number
+                <span aria-hidden="true">*</span></label
+              >
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                class="form-input"
+                placeholder="+91 99999 99999"
+                required
+                autocomplete="tel"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="weddingDate" class="form-label"
+                >Wedding Date <span aria-hidden="true">*</span></label
+              >
+              <input
+                type="date"
+                id="weddingDate"
+                name="weddingDate"
+                class="form-input"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="template" class="form-label"
+                >Interested Template</label
+              >
+              <select id="template" name="template" class="form-select">
+                <option value="">Select a template (optional)</option>
+                <option value="Arjun &amp; Meera">
+                  Arjun &amp; Meera — Royal
+                </option>
+                <option value="Arjun &amp; Meera — Vol. II">
+                  Arjun &amp; Meera — Vol. II — Modern
+                </option>
+                <option value="Arjun &amp; Ananya">
+                  Arjun &amp; Ananya — Traditional
+                </option>
+                <option value="Custom Design">
+                  Custom Design — Bespoke
+                </option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label"
+                >Message <span aria-hidden="true">*</span></label
+              >
+              <textarea
+                id="message"
+                name="message"
+                class="form-textarea"
+                placeholder="Tell us about your wedding, your vision, or any questions you have..."
+                required
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="btn btn-primary form-submit"
+              style="width: 100%"
+            >
+              Send Enquiry
+            </button>
+
+            <p
+              class="form-note"
+              style="
+                margin-top: var(--space-md);
+                text-align: center;
+                font-size: 0.875rem;
+                color: var(--color-brown-light);
+              "
+            >
+              By submitting, you'll open your email client with a pre-filled
+              enquiry. We'll reply within 24 hours.
+            </p>
+          </form>
+
+          <!-- Contact Info -->
+          <div class="contact-info reveal" style="transition-delay: 0.2s">
+            <h2
+              class="section-title"
+              style="text-align: left; margin-bottom: var(--space-xl)"
+            >
+              Other Ways to Connect
+            </h2>
+
+            <a
+              href="mailto:hello@theweddingsframe.com"
+              class="contact-info-card"
+            >
+              <div class="contact-info-icon" aria-hidden="true">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                  ></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="contact-info-title">Email Us</h3>
+                <p class="contact-info-detail">We'll respond within 24 hours</p>
+                <span class="contact-info-link"
+                  >theweddindsframe@gmail.com</span
+                >
+              </div>
+            </a>
+
+            <a
+              href="https://wa.me/917013701790"
+              class="contact-info-card"
+              target="_blank"
+              rel="noopener noreferrer"
+              onclick="
+                event.preventDefault();
+                window.TheWeddingsFrame.openWhatsApp();
+              "
+            >
+              <div
+                class="contact-info-icon"
+                aria-hidden="true"
+                style="background: linear-gradient(135deg, #25d366, #128c7e)"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                  ></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="contact-info-title">WhatsApp</h3>
+                <p class="contact-info-detail">Chat with us directly</p>
+                <span class="contact-info-link">+91 70137 701790</span>
+              </div>
+            </a>
+
+            <a
+              href="https://instagram.com/the_weddings_frame"
+              class="contact-info-card"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div
+                class="contact-info-icon"
+                aria-hidden="true"
+                style="
+                  background: linear-gradient(
+                    135deg,
+                    #e1306c,
+                    #f77737,
+                    #fcaf45
+                  );
+                "
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path
+                    d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                  ></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </div>
+              <div>
+                <h3 class="contact-info-title">Instagram</h3>
+                <p class="contact-info-detail">Follow our latest work</p>
+                <span class="contact-info-link">@the_weddings_frame</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="logo">The Weddings Frame</a>
+            <p class="footer-tagline">
+              Beautiful wedding invitations, made to be remembered.
+            </p>
+            <div
+              class="footer-social"
+              role="list"
+              aria-label="Social media links"
+            >
+              <a
+                href="https://instagram.com/theweddingsframe"
+                class="social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow us on Instagram"
+                role="listitem"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path
+                    d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                  ></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <nav class="footer-nav" aria-label="Quick links">
+            <h3 class="footer-title">Quick Links</h3>
+            <ul class="footer-links" role="list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="templates.html">Templates</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer-nav" aria-label="Social">
+            <h3 class="footer-title">Follow Us</h3>
+            <ul class="footer-links" role="list">
+              <li>
+                <a
+                  href="https://instagram.com/theweddingsframe"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Instagram</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <address class="footer-nav" aria-label="Contact information">
+            <h3 class="footer-title">Contact</h3>
+            <ul class="footer-contact" role="list">
+              <li>
+                <a href="mailto:hello@theweddingsframe.com"
+                  >hello@theweddingsframe.com</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://wa.me/919999999999"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >WhatsApp: +91 99999 99999</a
+                >
+              </li>
+            </ul>
+          </address>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copyright">
+            &copy; <span class="current-year">2026</span> The Weddings Frame.
+            All rights reserved.
+          </p>
+          <nav class="footer-legal" aria-label="Legal links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

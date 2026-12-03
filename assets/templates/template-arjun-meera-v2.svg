@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="am2Bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0807"/>
+      <stop offset="40%" style="stop-color:#15100d"/>
+      <stop offset="100%" style="stop-color:#0a0807"/>
+    </linearGradient>
+    <linearGradient id="am2Copper" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#b8860b"/>
+      <stop offset="50%" style="stop-color:#daa520"/>
+      <stop offset="100%" style="stop-color:#b8860b"/>
+    </linearGradient>
+    <linearGradient id="am2Warm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a1f14"/>
+      <stop offset="100%" style="stop-color:#1a120a"/>
+    </linearGradient>
+    <radialGradient id="am2Moon" cx="50%" cy="20%" r="70%">
+      <stop offset="0%" style="stop-color:rgba(218,165,32,0.08)"/>
+      <stop offset="100%" style="stop-color:transparent"/>
+    </radialGradient>
+    <radialGradient id="am2Glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:rgba(218,165,32,0.05)"/>
+      <stop offset="100%" style="stop-color:transparent"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="800" fill="url(#am2Bg)"/>
+  <rect width="600" height="800" fill="url(#am2Moon)"/>
+  <rect width="600" height="800" fill="url(#am2Glow)"/>
+  
+  <!-- Subtle film grain texture -->
+  <g opacity="0.03">
+    <rect width="600" height="800" fill="url(#filmGrain)"/>
+  </g>
+  
+  <!-- Decorative border -->
+  <rect x="20" y="20" width="560" height="760" fill="none" stroke="url(#am2Copper)" stroke-width="0.5" rx="12" opacity="0.2"/>
+  <rect x="30" y="30" width="540" height="740" fill="none" stroke="url(#am2Copper)" stroke-width="0.5" rx="8" opacity="0.1" stroke-dasharray="8,16"/>
+  
+  <!-- Top - Volume indicator -->
+  <g transform="translate(300, 80)" text-anchor="middle" font-family="Inter, sans-serif" fill="#daa520" opacity="0.6">
+    <text x="0" y="-10" font-size="9" letter-spacing="0.3em" text-transform="uppercase">Vol. II · After Dark</text>
+    <text x="0" y="12" font-size="11" letter-spacing="0.2em" text-transform="uppercase" font-weight="500">A Film About Two People</text>
+    <line x1="-40" y1="22" x2="40" y2="22" stroke="#daa520" stroke-width="0.5" opacity="0.4"/>
+  </g>
+  
+  <!-- Center - Main Title Card -->
+  <g transform="translate(300, 320)" text-anchor="middle">
+    <!-- Film frame -->
+    <rect x="-180" y="-100" width="360" height="200" fill="none" stroke="url(#am2Copper)" stroke-width="1" rx="4" opacity="0.3"/>
+    <rect x="-175" y="-95" width="350" height="190" fill="url(#am2Warm)" opacity="0.3"/>
+    
+    <!-- Couple names -->
+    <text x="0" y="-30" font-family="Cormorant Garamond, Georgia, serif" font-size="42" font-weight="300" fill="#fdfbf7" letter-spacing="0.02em">Arjun &amp; Meera</text>
+    <text x="0" y="15" font-family="Inter, sans-serif" font-size="10" fill="#daa520" letter-spacing="0.4em" text-transform="uppercase">Jaipur · Rajasthan</text>
+    <text x="0" y="38" font-family="Inter, sans-serif" font-size="16" fill="#fdfbf7" letter-spacing="0.15em" font-weight="300">18.09.2027</text>
+    
+    <!-- Moon icon -->
+    <g transform="translate(0, 75)" fill="none" stroke="#daa520" stroke-width="1.5" opacity="0.7">
+      <circle r="20" cx="0" cy="0"/>
+      <path d="M-8,-5 Q0,-12 8,-5 Q12,0 8,5 Q0,12 -8,5 Z" fill="#daa520" opacity="0.2"/>
+    </g>
+  </g>
+  
+  <!-- Chapter navigation preview -->
+  <g transform="translate(300, 560)" text-anchor="middle" font-family="Inter, sans-serif">
+    <text x="0" y="-20" font-size="9" fill="#daa520" letter-spacing="0.3em" text-transform="uppercase" opacity="0.6">Chapters</text>
+    <g font-size="11" fill="#c9a9a6" letter-spacing="0.1em">
+      <text x="-140" y="10" text-anchor="end" opacity="0.4">01 Story</text>
+      <text x="-70" y="10" text-anchor="end" opacity="0.6">02 Journey</text>
+      <text x="0" y="10" fill="#daa520" font-weight="500">03 Family</text>
+      <text x="70" y="10" text-anchor="start" opacity="0.6">04 Celebration</text>
+      <text x="140" y="10" text-anchor="start" opacity="0.4">05 Wedding</text>
+    </g>
+    
+    <!-- Progress indicator -->
+    <g transform="translate(0, 40)">
+      <rect x="-120" y="-2" width="240" height="2" fill="#2a1f14" rx="1"/>
+      <rect x="-120" y="-2" width="120" height="2" fill="url(#am2Copper)" rx="1"/>
+      <circle cx="-60" cy="0" r="5" fill="#daa520"/>
+    </g>
+  </g>
+  
+  <!-- Bottom - Countdown -->
+  <g transform="translate(300, 680)" text-anchor="middle" font-family="Inter, sans-serif">
+    <text x="0" y="-10" font-size="9" fill="#daa520" letter-spacing="0.2em" text-transform="uppercase" opacity="0.6">The Night Begins In</text>
+    <g font-family="Cormorant Garamond, Georgia, serif" font-size="28" fill="#fdfbf7" font-weight="300">
+      <text x="-90" y="30" text-anchor="end">27</text>
+      <text x="-60" y="30">:</text>
+      <text x="-30" y="30" text-anchor="end">04</text>
+      <text x="0" y="30">:</text>
+      <text x="30" y="30" text-anchor="end">12</text>
+      <text x="60" y="30">:</text>
+      <text x="90" y="30" text-anchor="start">09</text>
+    </g>
+    <text x="0" y="60" font-size="8" fill="#c9a9a6" letter-spacing="0.1em">Days : Hours : Minutes : Seconds</text>
+  </g>
+  
+  <!-- Corner film perforations -->
+  <g fill="#daa520" opacity="0.15">
+    <circle cx="40" cy="40" r="3"/>
+    <circle cx="40" cy="100" r="3"/>
+    <circle cx="40" cy="700" r="3"/>
+    <circle cx="40" cy="760" r="3"/>
+    <circle cx="560" cy="40" r="3"/>
+    <circle cx="560" cy="100" r="3"/>
+    <circle cx="560" cy="700" r="3"/>
+    <circle cx="560" cy="760" r="3"/>
+  </g>
+  
+  <!-- "Immersive Scroll" indicator -->
+  <g transform="translate(300, 785)" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#daa520" opacity="0.5" letter-spacing="0.15em" text-transform="uppercase">
+    <text x="0" y="0">Immersive Chapter Navigation</text>
+  </g>
+</svg>
