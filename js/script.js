@@ -35,6 +35,14 @@ const templates = [
     description: "An interactive journey through two families becoming one, set at Udaipur's City Palace. Features WebGL petals, seven promises, and a keepsake finale.",
     image: "assets/templates/template-arjun-ananya.svg",
     link: "https://weddingdesign3.vercel.app/"
+  },
+  {
+    id: 4,
+    name: "Arjun & Ananya — The Wedding Film",
+    category: "Modern",
+    description: "A cinematic wedding film invitation with immersive scroll storytelling, memory museum, event timeline, countdown, and RSVP. Set at Jagmandir Island Palace, Udaipur.",
+    image: "assets/templates/template-arjun-ananya-film.svg",
+    link: "https://weddingdesign4.vercel.app/"
   }
 ];
 
