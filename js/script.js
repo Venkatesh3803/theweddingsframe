@@ -43,6 +43,14 @@ const templates = [
     description: "A cinematic wedding film invitation with immersive scroll storytelling, memory museum, event timeline, countdown, and RSVP. Set at Jagmandir Island Palace, Udaipur.",
     image: "assets/templates/template-arjun-ananya-film.svg",
     link: "https://weddingdesign4.vercel.app/"
+  },
+  {
+    id: 5,
+    name: "Rahul & Ananya",
+    category: "Traditional",
+    description: "A lake-side wedding invitation experience at ITC Mementos, Udaipur. Featuring a detailed event timeline, RSVP, and photo gallery.",
+    image: "assets/templates/template-rahul-ananya.svg",
+    link: "https://weddingdesign5.vercel.app/"
   }
 ];
 
