@@ -51,6 +51,14 @@ const templates = [
     description: "A lake-side wedding invitation experience at ITC Mementos, Udaipur. Featuring a detailed event timeline, RSVP, and photo gallery.",
     image: "assets/templates/template-rahul-ananya.svg",
     link: "https://weddingdesign5.vercel.app/"
+  },
+  {
+    id: 6,
+    name: "Aarav & Meera",
+    category: "Modern",
+    description: "A royal garden wedding invitation experience. Features scroll storytelling, event details, gallery, and an RSVP section set against the backdrop of Udaipur.",
+    image: "assets/templates/template-aarav-meera.png",
+    link: "https://weddingdesign6.vercel.app/"
   }
 ];
 
